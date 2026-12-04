@@ -34,33 +34,69 @@ To create an agency-index.json:
       <td>str</td>
       <td>The agency acronym for Clinger Cohen Act agency, as defined by the United States Government Manual.</td>
       <td>
-        - USDA<br>
+        - BLS<br>
+        - CFPB<br>
+        - CFTC<br>
+        - CPSC<br>
+        - DFC<br>
+        - DHS<br>
         - DOC<br>
         - DOD<br>
-        - ED<br>
         - DOE<br>
-        - HHS<br>
-        - HUD<br>
-        - DHS<br>
         - DOI<br>
         - DOJ<br>
         - DOL<br>
         - DOS<br>
         - DOT<br>
-        - TREASURY<br>
-        - VA<br>
-        - CFPB<br>
+        - EAC<br>
+        - ED<br>
+        - EEOC<br>
         - EPA<br>
+        - EXIM<br>
+        - FCC<br>
+        - FDIC<br>
         - FEC<br>
+        - FERC<br>
+        - FGDC<br>
+        - FHFA<br>
+        - FLC<br>
+        - FMC<br>
+        - FRB<br>
+        - FRTIB<br>
+        - FTC<br>
         - GSA<br>
+        - HHS<br>
+        - HUD<br>
+        - IAF<br>
+        - IBWC<br>
+        - IMLS<br>
+        - LOC<br>
+        - MCC<br>
+        - MSPB<br>
         - NARA<br>
         - NASA<br>
+        - NCUA<br>
+        - NEA<br>
+        - NEH<br>
+        - NIST<br>
         - NRC<br>
         - NSF<br>
+        - NTIA<br>
+        - NTSB<br>
+        - OGE<br>
+        - OMB<br>
         - OPM<br>
+        - PBGC<br>
+        - RRB<br>
         - SBA<br>
+        - SEC<br>
         - SSA<br>
-        - USAID
+        - TREASURY<br>
+        - TVA<br>
+        - USAID<br>
+        - USDA<br>
+        - USITC<br>
+        - VA
       </td>
     </tr>
     <tr>
